@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Kevin 👋
 
-<!--
-**kevinrugamafernandes-cloud/kevinrugamafernandes-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Junior Software Developer from Costa Rica 🇨🇷
 
-Here are some ideas to get you started:
+💻 Technologies I work with:
+- Python
+- TypeScript
+- React
+- SQLite
+- PostgreSQL
+- Tailwind CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Main Projects 🚀
+- **NegocioSys** → Administrative desktop system with inventory, sales and billing
+- **MENUS-SISTEMA** → Restaurant QR ordering platform
+- **AuraShop** → Premium ecommerce frontend with modern UI
+
+## Currently improving 📚
+- Full Stack Development
+- Software Architecture
+- AI-assisted coding workflows
+
+## Contact 📩
+- Email: kevinrugamafernandes@gmail.com
+- Location: San Carlos, Costa Rica
+
+## Goal 🎯
+Build practical software solutions with strong design, functionality and real-world value.
