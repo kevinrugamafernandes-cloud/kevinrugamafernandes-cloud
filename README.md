@@ -3,14 +3,14 @@
 ## Backend & Cloud-Oriented Developer from Costa Rica
 
 💻 Technologies I work with:
-• Python
-• TypeScript
-• PostgreSQL
-• Node.js
-• AWS (Learning)
-• Docker (Learning)
-• React
-• SQLite
+- Python
+- TypeScript
+- PostgreSQL
+- Node.js
+- AWS (Learning)
+- Docker (Learning)
+- React
+- SQLite
 
 ## Main Projects 🚀
 - **NegocioSys** → Backend-oriented administrative system with authentication, role management, billing, inventory and SQLite architecture.
