@@ -1,28 +1,32 @@
 # Hi, I'm Kevin 👋
 
-## Junior Software Developer from Costa Rica 🇨🇷
+## Backend & Cloud-Oriented Developer from Costa Rica
 
 💻 Technologies I work with:
-- Python
-- TypeScript
-- React
-- SQLite
-- PostgreSQL
-- Tailwind CSS
+• Python
+• TypeScript
+• PostgreSQL
+• Node.js
+• AWS (Learning)
+• Docker (Learning)
+• React
+• SQLite
 
 ## Main Projects 🚀
-- **NegocioSys** → Administrative desktop system with inventory, sales and billing
-- **MENUS-SISTEMA** → Restaurant QR ordering platform
-- **AuraShop** → Premium ecommerce frontend with modern UI
+- **NegocioSys** → Backend-oriented administrative system with authentication, role management, billing, inventory and SQLite architecture.
+- **MENUS-SISTEMA** → Restaurant ordering platform with multi-panel architecture, API integration and scalable backend structure.
+- **AuraShop** → Modern ecommerce frontend focused on premium UI, animations and user experience.
 
 ## Currently improving 📚
-- Full Stack Development
-- Software Architecture
-- AI-assisted coding workflows
+• Backend Architecture
+• Cloud Computing (AWS)
+• AI-assisted development workflows
+• Scalable API Design
+• System Design
 
 ## Contact 📩
 - Email: kevinrugamafernandes@gmail.com
 - Location: San Carlos, Costa Rica
 
 ## Goal 🎯
-Build practical software solutions with strong design, functionality and real-world value.
+Build scalable backend systems and cloud-oriented software solutions with real-world impact.
